@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Hazard &amp; Evacuation WebGIS — Sta. Fe, Leyte</title>
+
+  <!-- Leaflet CSS CDN -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Sta. Fe DRRM Hazard &amp; Evacuation WebGIS</h1>
+    <p>Interactive Flood, Landslide &amp; Safe Shelter Decision-Support Map</p>
+  </header>
+
+  <main class="workspace">
+    <aside class="sidebar">
+      <section class="info-card">
+        <h2>Study Area Overview</h2>
+        <p><strong>Municipality:</strong> Sta. Fe, Leyte</p>
+        <p><strong>Command Center:</strong> Sta. Fe MDRRMO Operations Center</p>
+        <p>Click any marker on the map to inspect risk ratings, coordinates, and shelter capacity.</p>
+      </section>
+
+      <!-- Map Legend -->
+      <section class="legend-card" id="map-legend">
+        <h2>Map Legend</h2>
+        <ul>
+          <li><span class="swatch high-risk"></span> High Risk (Flood / Landslide)</li>
+          <li><span class="swatch mod-risk"></span> Moderate Risk (Flood / Landslide)</li>
+          <li><span class="swatch low-risk"></span> Low Risk (Flood / Landslide)</li>
+          <li><span class="swatch evac-safe"></span> Designated Evacuation Center</li>
+          <li><span class="swatch cmd-center"></span> MDRRMO Command Center</li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Dedicated Map Container -->
+    <div id="map" aria-label="Interactive Hazard and Evacuation Map"></div>
+  </main>
+
+  <footer class="app-footer">
+    <p>Advanced ICT for Geodetic Engineering | Data Format: GeoJSON (WGS 84 / EPSG:4326)</p>
+  </footer>
+
+  <!-- Leaflet JS CDN -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <!-- Custom WebGIS Script -->
+  <script src="script.js"></script>
+</body>
+</html>

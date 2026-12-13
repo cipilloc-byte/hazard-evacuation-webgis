@@ -1,0 +1,19 @@
+id,name,feature_type,risk_level,latitude,longitude,capacity_or_notes
+1,Brgy. Zone 1 Lowland Creek,Flood,High,11.1842,124.9145,Severe flash flood zone during heavy monsoon rain (up to 1.5m depth)
+2,Brgy. Zone 2 Riverside Settlement,Flood,High,11.1835,124.9158,High overflow risk from adjacent creek during typhoons
+3,Brgy. San Roque Rice Basin,Flood,Moderate,11.1815,124.9180,Seasonal sheet flooding along drainage canal (0.5m-0.8m)
+4,Brgy. Cabangcalan Canal Crossing,Flood,Moderate,11.1828,124.9122,Moderate drainage backflow during continuous rainfall
+5,Brgy. Katipunan Highway Crossing,Flood,Low,11.1860,124.9110,Minor ponding during intense downpours; passable to light vehicles
+6,Brgy. Zone 3 Market Frontage,Flood,Low,11.1855,124.9148,Shallow street runoff; clears within 30 minutes after rain
+7,Brgy. Bulod Upper Ridge,Landslide,High,11.1925,124.9040,Steep weathered slope; high susceptibility to rain-induced debris flow
+8,Brgy. Hibunawon Quarry Slope,Landslide,High,11.1940,124.9025,Unstable cut slope; evacuate immediately during Red Rainfall Warning
+9,Brgy. Pitogo Foothill Trail,Landslide,Moderate,11.1895,124.9075,Moderate slope instability; monitor soil saturation during typhoons
+10,Brgy. Baculanad Hillside Road,Landslide,Moderate,11.1910,124.9060,Potential minor rockfall along road embankment
+11,Brgy. Gapas Gentle Terrace,Landslide,Low,11.1880,124.9092,Low-gradient rolling terrain; minimal mass-wasting hazard
+12,Brgy. San Isidro Rolling Plain,Landslide,Low,11.1872,124.9102,Stable consolidated soil; low landslide susceptibility
+13,Sta. Fe Central Elementary School,Evacuation Center,Safe,11.1852,124.9132,Capacity: 450 persons | Concrete 2-storey classrooms and generator
+14,Sta. Fe Municipal Covered Court,Evacuation Center,Safe,11.1848,124.9140,Capacity: 300 persons | Reinforced roof, medical desk and water tank
+15,Sta. Fe Stand-Alone Senior High School,Evacuation Center,Safe,11.1856,124.9165,Capacity: 500 persons | Elevated concrete campus along Route 70
+16,Brgy. Zone 2 Multi-Purpose Hall,Evacuation Center,Safe,11.1840,124.9130,Capacity: 150 persons | Primary barangay assembly and relief hub
+17,Brgy. Katipunan Barangay Hall & Court,Evacuation Center,Safe,11.1865,124.9115,Capacity: 200 persons | Designated shelter for western barangays
+18,Brgy. San Roque Chapel & Covered Area,Evacuation Center,Safe,11.1822,124.9172,Capacity: 180 persons | Elevated concrete floor above flood level
